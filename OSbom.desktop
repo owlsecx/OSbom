@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OSbom
+Comment=Software Bill of Materials generator & offline dependency advisory matcher
+Exec=OSbom
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=OSbom;owlsec;security;sbom;cyclonedx;spdx;dependencies;cve;lockfile;
+StartupNotify=true
