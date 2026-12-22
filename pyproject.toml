@@ -8,7 +8,7 @@ version = "1.0"
 description = "Software Bill of Materials generator & offline advisory matcher — parses requirements/Pipfile/poetry, package-lock/npm-shrinkwrap/yarn/pnpm, go.mod/go.sum, Cargo.lock, Gemfile.lock and composer.lock; exports CycloneDX 1.5, SPDX 2.3, CSV, Markdown and native JSON with purl generation and license hints; matches against an offline advisory DB (built-in + external JSON / OSV-lite) with a version-range matcher, SBOM diff, hash inventory and a CI policy gate"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["sbom", "cyclonedx", "spdx", "lockfile", "dependencies", "cve", "advisory", "purl", "supply-chain", "owlsec"]
 classifiers = [
